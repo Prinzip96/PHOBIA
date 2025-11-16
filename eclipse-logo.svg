@@ -1,0 +1,7 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Texto "PHOBIA" -->
+  <text x="10" y="35" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="700" fill="#000000" text-transform="uppercase" letter-spacing="0.1em">PHOBIA</text>
+  
+  <!-- Texto "ECLIPSE" -->
+  <text x="10" y="55" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="400" fill="#666666" text-transform="uppercase" letter-spacing="0.05em">ECLIPSE</text>
+</svg>

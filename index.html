@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Techno Fest | Eclipse</title>
+    <meta name="description" content="Phobia Festival en Fuengirola - Marenostrum. Techno, experiencias inmersivas y un line-up de primer nivel. 12 de julio. Compra tus entradas.">
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://phobiafest.com/">
+    <meta name="theme-color" content="#0a0a0a">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Phobia Festival | Fuengirola - Marenostrum">
+    <meta property="og:description" content="Techno y experiencias inmersivas. 12 de julio. Compra tus entradas para Phobia Festival.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://phobiafest.com/">
+    <meta property="og:site_name" content="Phobia Festival">
+    <meta property="og:image" content="https://phobiafest.com/PHOBIA/festi/LOGO_PHOBIA_LOGO_NEGATIVO_1.svg">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Phobia Festival | Fuengirola - Marenostrum">
+    <meta name="twitter:description" content="Techno y experiencias inmersivas. 12 de julio. Compra tus entradas.">
+    <meta name="twitter:image" content="https://phobiafest.com/PHOBIA/festi/LOGO_PHOBIA_LOGO_NEGATIVO_1.svg">
+    <!-- Preload local display font -->
+    <link rel="preload" href="fonts/Hunters K-Pop.otf" as="font" type="font/otf" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?display=swap&family=Space+Grotesk:wght@400;500;700" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Structured Data: Event -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MusicEvent",
+      "name": "Phobia Festival",
+      "description": "Festival de techno con experiencias inmersivas en Fuengirola - Marenostrum.",
+      "startDate": "2025-07-12T00:00:00+02:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": "Marenostrum Fuengirola",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Fuengirola",
+          "addressRegion": "Málaga",
+          "addressCountry": "ES"
+        }
+      },
+      "image": [
+        "https://phobiafest.com/PHOBIA/festi/LOGO_PHOBIA_LOGO_NEGATIVO_1.svg",
+        "https://phobiafest.com/PHOBIA/festi/Escenario%202.png"
+      ],
+      "organizer": {
+        "@type": "Organization",
+        "name": "Phobia Festival",
+        "url": "https://phobiafest.com/"
+      },
+      "url": "https://phobiafest.com/",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://phobiafest.com/PHOBIA/festi/Tickets.html",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+    </script>
+</head>
+<body>
+    <div class="page-container noise">
+        
+        <header class="header">
+            <div class="header-nav">
+                <button class="nav-button line-up-button" onclick="scrollToLineUp()">
+                    LINE UP
+                </button>
+                <button class="nav-button" onclick="goToNosotros()">
+                    SOBRE NOSOTROS
+                </button>
+                <button class="eye-button" onclick="goToIndex()">
+                    <img src="ISOTIPO_PHOBIA-02.svg" alt="Eye" class="eye-icon">
+                </button>
+                <button class="nav-button tickets-button" onclick="goToTickets()">
+                    TICKETS
+                </button>
+                <button class="nav-button" onclick="goToContacto()">
+                    CONTACTO
+                </button>
+                <button class="lang-toggle" onclick="toggleLanguage()">
+                    ES/EN
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            
+            <section class="hero-section">
+                <iframe 
+                    src='https://my.spline.design/unchained-2GJK9L49tF5056CuDJktSUJF/' 
+                    frameborder='0' 
+                    width='100%' 
+                    height='100%'
+                    style='position: absolute; top: 0; left: 0; z-index: -1;'
+                ></iframe>
+                <div class="hero-overlay"></div>
+                
+                <div class="hero-content">
+                    <h1 class="hero-title animate-blur-in-title glitch-title">Phobia</h1>
+                    <div id="countdown" class="countdown" aria-live="polite"></div>
+                </div>
+                
+                <div class="marquee">
+                    <div class="marquee-content">
+                        ✹ Fuengirola - Marenostrum ✹ Fuengirola - Marenostrum ✹ Fuengirola - Marenostrum ✹ Fuengirola - Marenostrum ✹ Fuengirola - Marenostrum ✹ Fuengirola - Marenostrum ✹ Fuengirola - Marenostrum ✹ Fuengirola - Marenostrum ✹ Fuengirola - Marenostrum ✹
+                    </div>
+                </div>
+            </section>
+            
+            <section id="lineup" class="lineup-section">
+                <div class="lineup-container">
+                    <div class="lineup-inner">
+                        <h2 class="section-title glitch-title">Line-up Preview</h2>
+                        
+                        <div class="artist-grid">
+                            
+                            <div class="artist-card group">
+                                <div 
+                                    class="artist-image" 
+                                    style='background-image: url("cartelcharlotte1 2.png");'
+                                ></div>
+                                <div class="artist-overlay"></div>
+                                <div class="artist-name-container">
+                                    <p class="artist-name">Charlotte</p>
+                                </div>
+                            </div>
+                            
+                            <div class="artist-card group">
+                                <div 
+                                    class="artist-image" 
+                                    style='background-image: url("bencartel-1 1.png");'
+                                ></div>
+                                <div class="artist-overlay"></div>
+                                <div class="artist-name-container">
+                                    <p class="artist-name">Ben</p>
+                                </div>
+                            </div>
+                            
+                            <div class="artist-card group">
+                                <div 
+                                    class="artist-image" 
+                                    style='background-image: url("svencartel-1 1.png");'
+                                ></div>
+                                <div class="artist-overlay"></div>
+                                <div class="artist-name-container">
+                                    <p class="artist-name">Sveny</p>
+                                </div>
+                            </div>
+                            
+                            <div class="artist-card more-artists glitch-hover" onclick="scrollToLineUp()">
+                                <div class="more-artists-text">
+                                    <p class="artist-name">Y Más</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div id="tickets" class="ticket-button-container">
+                            <button class="ticket-button">
+                                Comprar Entradas
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="faq-section">
+                <div class="faq-container">
+                    <div class="faq-inner">
+                        <h2 class="section-title glitch-title">Preguntas Frecuentes</h2>
+                        
+                        <div class="faq-grid">
+                            <div class="faq-item">
+                                <h3 class="faq-question">¿Cuándo y dónde es el evento?</h3>
+                                <p class="faq-answer">El evento se realizará el 12 de julio en un lugar por confirmar. Los detalles exactos se enviarán por email a los compradores de entradas.</p>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <h3 class="faq-question">¿Qué incluye la entrada?</h3>
+                                <p class="faq-answer">La entrada incluye acceso completo al festival, todas las actuaciones del lineup y acceso a las zonas comunes del evento.</p>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <h3 class="faq-question">¿Hay restricciones de edad?</h3>
+                                <p class="faq-answer">El evento es para mayores de 18 años. Se requerirá identificación válida en la entrada.</p>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <h3 class="faq-question">¿Se puede reembolsar la entrada?</h3>
+                                <p class="faq-answer">Las entradas no son reembolsables, pero sí transferibles. Puedes cambiar el nombre del titular hasta 48 horas antes del evento.</p>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <h3 class="faq-question">¿Habrá comida y bebida?</h3>
+                                <p class="faq-answer">Sí, habrá varios puntos de venta de comida y bebida dentro del recinto. Se aceptan pagos en efectivo y tarjeta.</p>
+                            </div>
+                            
+                            <div class="faq-item">
+                                <h3 class="faq-question">¿Qué debo llevar?</h3>
+                                <p class="faq-answer">Recomendamos ropa cómoda, calzado cerrado, identificación y una actitud positiva. No se permiten cámaras profesionales sin autorización.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="escenario-image-container">
+                            <img src="Escenario 2.png" alt="Escenario" class="escenario-image" onclick="openImageModal()">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-content">
+                    <div class="footer-logo-section">
+                        <div class="footer-logo">
+                            <img src="ISOTIPO_PHOBIA-02.svg" alt="Phobia Logo">
+                        </div>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/phobia.techno/" target="_blank" class="social-icon" title="Instagram">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-info">
+                        <p class="footer-text">12 de Julio 2024</p>
+                        <p class="footer-text">Fuengirola - Marenostrum</p>
+                        <p class="footer-text">contacto@phobiafest.com</p>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link">Inicio</a>
+                        <a href="Line-Up.html" class="footer-link">Line Up</a>
+                        <a href="Tickets.html" class="footer-link">Tickets</a>
+                        <a href="Nosotros.html" class="footer-link">Nosotros</a>
+                        <a href="Contacto.html" class="footer-link">Contacto</a>
+                    </div>
+                    
+                </div>
+                
+                <div class="footer-bottom">
+                    <p class="footer-copyright">© 2024 Phobia Festival. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal para imagen del escenario -->
+    <div id="imageModal" class="image-modal" onclick="closeImageModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close-button" onclick="closeImageModal()">&times;</span>
+            <img src="Escenario 2.png" alt="Escenario" class="modal-image">
+        </div>
+    </div>
+
+    <script>
+        function scrollToLineUp() {
+            window.location.href = 'Line-Up.html';
+        }
+
+        function scrollToTickets() {
+            document.getElementById('tickets').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function goToIndex() {
+            window.location.href = 'index.html';
+        }
+        
+        function goToNosotros() {
+            window.location.href = 'Nosotros.html';
+        }
+
+        function goToTickets() {
+            window.location.href = 'Tickets.html';
+        }
+
+        function goToContacto() {
+            window.location.href = 'Contacto.html';
+        }
+
+        // Simple countdown setup (edit the date below as needed)
+        (function initCountdown() {
+            var countdownEl = document.getElementById('countdown');
+            if (!countdownEl) return;
+
+            // Próximo 12 de julio (00:00 hora local)
+            var nowInit = new Date();
+            var year = nowInit.getFullYear();
+            var target = new Date(year, 6, 12, 0, 0, 0, 0); // Mes 6 = julio
+            if (nowInit > target) {
+                target = new Date(year + 1, 6, 12, 0, 0, 0, 0);
+            }
+
+            function updateCountdown() {
+                var now = new Date();
+                var diffMs = target - now;
+
+                if (diffMs <= 0) {
+                    countdownEl.textContent = '¡El evento ha comenzado!';
+                    clearInterval(timerId);
+                    return;
+                }
+
+                var secondsTotal = Math.floor(diffMs / 1000);
+                var days = Math.floor(secondsTotal / 86400);
+                var hours = Math.floor((secondsTotal % 86400) / 3600);
+                var minutes = Math.floor((secondsTotal % 3600) / 60);
+                var seconds = secondsTotal % 60;
+
+                // Zero-pad
+                var hh = String(hours).padStart(2, '0');
+                var mm = String(minutes).padStart(2, '0');
+                var ss = String(seconds).padStart(2, '0');
+
+                countdownEl.textContent = days + 'd ' + hh + 'h ' + mm + 'm ' + ss + 's';
+            }
+
+            updateCountdown();
+            var timerId = setInterval(updateCountdown, 1000);
+        })();
+        
+        function openImageModal() {
+            document.getElementById('imageModal').style.display = 'flex';
+            document.body.style.overflow = 'hidden'; // Prevenir scroll del body
+        }
+
+        function closeImageModal() {
+            document.getElementById('imageModal').style.display = 'none';
+            document.body.style.overflow = 'auto'; // Restaurar scroll del body
+        }
+
+        // Cerrar modal con tecla Escape
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeImageModal();
+            }
+        });
+
+        function toggleLanguage() {
+            // Alternar entre español e inglés
+            const html = document.documentElement;
+            const currentLang = html.getAttribute('lang');
+            const newLang = currentLang === 'es' ? 'en' : 'es';
+            html.setAttribute('lang', newLang);
+            
+            // Textos en español
+            const spanishTexts = {
+                title: 'Techno Fest | Eclipse',
+                heroTitle: 'Phobia',
+                lineUpPreview: 'Line-up Preview',
+                moreArtists: 'Y Más',
+                buyTickets: 'Comprar Entradas',
+                faq: 'Preguntas Frecuentes',
+                whenWhere: '¿Cuándo y dónde es el evento?',
+                whenAnswer: 'El evento se realizará el 12 de julio en un lugar por confirmar. Los detalles exactos se enviarán por email a los compradores de entradas.',
+                whatIncludes: '¿Qué incluye la entrada?',
+                includesAnswer: 'La entrada incluye acceso completo al festival, todas las actuaciones del lineup y acceso a las zonas comunes del evento.',
+                ageRestrictions: '¿Hay restricciones de edad?',
+                ageAnswer: 'El evento es para mayores de 18 años. Se requerirá identificación válida en la entrada.',
+                refundPolicy: '¿Se puede reembolsar la entrada?',
+                refundAnswer: 'Las entradas no son reembolsables, pero sí transferibles. Puedes cambiar el nombre del titular hasta 48 horas antes del evento.',
+                foodDrink: '¿Habrá comida y bebida?',
+                foodAnswer: 'Sí, habrá varios puntos de venta de comida y bebida dentro del recinto. Se aceptan pagos en efectivo y tarjeta.',
+                whatToBring: '¿Qué debo llevar?',
+                bringAnswer: 'Recomendamos ropa cómoda, calzado cerrado, identificación y una actitud positiva. No se permiten cámaras profesionales sin autorización.'
+            };
+            
+            // Textos en inglés
+            const englishTexts = {
+                title: 'Techno Fest | Eclipse',
+                heroTitle: 'Phobia',
+                lineUpPreview: 'Line-up Preview',
+                moreArtists: 'And More',
+                buyTickets: 'Buy Tickets',
+                faq: 'Frequently Asked Questions',
+                whenWhere: 'When and where is the event?',
+                whenAnswer: 'The event will take place on July 12th at a location to be confirmed. Exact details will be sent by email to ticket buyers.',
+                whatIncludes: 'What does the ticket include?',
+                includesAnswer: 'The ticket includes full access to the festival, all lineup performances and access to the common areas of the event.',
+                ageRestrictions: 'Are there age restrictions?',
+                ageAnswer: 'The event is for people over 18 years old. Valid identification will be required at the entrance.',
+                refundPolicy: 'Can the ticket be refunded?',
+                refundAnswer: 'Tickets are non-refundable but transferable. You can change the holder\'s name until 48 hours before the event.',
+                foodDrink: 'Will there be food and drinks?',
+                foodAnswer: 'Yes, there will be several food and drink outlets within the venue. Cash and card payments are accepted.',
+                whatToBring: 'What should I bring?',
+                bringAnswer: 'We recommend comfortable clothing, closed shoes, identification and a positive attitude. Professional cameras are not allowed without authorization.'
+            };
+            
+            const texts = newLang === 'es' ? spanishTexts : englishTexts;
+            
+            // Actualizar textos
+            document.title = texts.title;
+            document.querySelector('.hero-title').textContent = texts.heroTitle;
+            document.querySelector('.section-title').textContent = texts.lineUpPreview;
+            document.querySelector('.artist-name').textContent = texts.moreArtists;
+            document.querySelector('.ticket-button').textContent = texts.buyTickets;
+            
+            // Actualizar FAQ
+            const faqItems = document.querySelectorAll('.faq-item');
+            if (faqItems.length >= 6) {
+                faqItems[0].querySelector('.faq-question').textContent = texts.whenWhere;
+                faqItems[0].querySelector('.faq-answer').textContent = texts.whenAnswer;
+                faqItems[1].querySelector('.faq-question').textContent = texts.whatIncludes;
+                faqItems[1].querySelector('.faq-answer').textContent = texts.includesAnswer;
+                faqItems[2].querySelector('.faq-question').textContent = texts.ageRestrictions;
+                faqItems[2].querySelector('.faq-answer').textContent = texts.ageAnswer;
+                faqItems[3].querySelector('.faq-question').textContent = texts.refundPolicy;
+                faqItems[3].querySelector('.faq-answer').textContent = texts.refundAnswer;
+                faqItems[4].querySelector('.faq-question').textContent = texts.foodDrink;
+                faqItems[4].querySelector('.faq-answer').textContent = texts.foodAnswer;
+                faqItems[5].querySelector('.faq-question').textContent = texts.whatToBring;
+                faqItems[5].querySelector('.faq-answer').textContent = texts.bringAnswer;
+            }
+        }
+    </script>
+</body>
+</html>

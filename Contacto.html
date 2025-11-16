@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Phobia | Contacto</title>
+    <meta name="robots" content="index,follow">
+    <link rel="canonical" href="https://phobiafest.com/contacto">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta property="og:title" content="Contacto | Phobia Festival">
+    <meta property="og:description" content="Contacta con el equipo de Phobia para prensa, artistas y colaboradores.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://phobiafest.com/contacto">
+    <meta property="og:site_name" content="Phobia Festival">
+    <meta property="og:image" content="https://phobiafest.com/PHOBIA/festi/LOGO_PHOBIA_LOGO_NEGATIVO_1.svg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contacto | Phobia Festival">
+    <meta name="twitter:description" content="Contacta con el equipo de Phobia para prensa, artistas y colaboradores.">
+    <meta name="twitter:image" content="https://phobiafest.com/PHOBIA/festi/LOGO_PHOBIA_LOGO_NEGATIVO_1.svg">
+    <link href="https://fonts.googleapis.com/css2?display=swap&family=Space+Grotesk:wght@400;500;700" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Contacta con el equipo de Phobia para prensa, artistas y colaboradores."/>
+</head>
+<body>
+    <div class="page-container noise">
+        
+        <header class="header">
+            <div class="header-nav">
+                <button class="nav-button line-up-button" onclick="goToLineUp()">
+                    LINE UP
+                </button>
+                <button class="nav-button" onclick="goToNosotros()">
+                    SOBRE NOSOTROS
+                </button>
+                <button class="eye-button" onclick="goToIndex()">
+                    <img src="ISOTIPO_PHOBIA-02.svg" alt="Eye" class="eye-icon">
+                </button>
+                <button class="nav-button tickets-button" onclick="goToTickets()">
+                    TICKETS
+                </button>
+                <button class="nav-button" onclick="goToContacto()">
+                    CONTACTO
+                </button>
+                <button class="lang-toggle" onclick="toggleLanguage()">
+                    ES/EN
+                </button>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="lineup-section">
+                <div class="lineup-container">
+                    <div class="contact-surface" style="width:100%; max-width:80rem; margin:0 auto;">
+                        <h1 class="section-title">Ponte en Contacto</h1>
+                        <p class="faq-answer" style="max-width: 56rem;">
+                            ¿Preguntas? ¿Necesitas ayuda? Estamos aquí para asegurarnos de que tengas la mejor experiencia.
+                        </p>
+                        <div class="contact-grid" style="margin-top:1rem; grid-template-columns: 1fr;">
+                            <div class="contact-card">
+                                <h2 class="section-title">Escríbenos</h2>
+                                <p class="helper-text">Responderemos lo antes posible. Todos los campos son obligatorios.</p>
+                                <form action="mailto:contacto@phobiafest.com" method="post" enctype="text/plain" class="form-grid form-grid-2">
+                                    <div class="form-field" style="grid-column: span 1">
+                                        <label class="faq-question" for="name">Nombre</label>
+                                        <input id="name" name="Nombre" type="text" class="input" placeholder="Tu nombre" required>
+                                    </div>
+                                    <div class="form-field" style="grid-column: span 1">
+                                        <label class="faq-question" for="email">Email</label>
+                                        <input id="email" name="Email" type="email" class="input" placeholder="tu@email.com" required>
+                                    </div>
+                                    <div class="form-field" style="grid-column: 1 / -1">
+                                        <label class="faq-question" for="motivo">Motivo</label>
+                                        <select id="motivo" name="Motivo" class="select" required>
+                                            <option value="" disabled selected>Selecciona una opción</option>
+                                            <option value="Prensa">Prensa</option>
+                                            <option value="Bookings">Bookings</option>
+                                            <option value="Colaboraciones">Colaboraciones</option>
+                                            <option value="Soporte">Soporte</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-field" style="grid-column: 1 / -1">
+                                        <label class="faq-question" for="message">Mensaje</label>
+                                        <textarea id="message" name="Mensaje" rows="6" class="textarea" placeholder="Cuéntanos más..." required></textarea>
+                                        <p class="helper-text">No compartiremos tu información con terceros.</p>
+                                    </div>
+                                    <div class="ticket-button-container" style="grid-column: 1 / -1; text-align: right;">
+                                        <button type="submit" class="ticket-button">Enviar</button>
+                                    </div>
+                                </form>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-content">
+                    <div class="footer-logo-section">
+                        <div class="footer-logo">
+                            <img src="ISOTIPO_PHOBIA-02.svg" alt="Phobia Logo">
+                        </div>
+                        <div class="footer-social">
+                            <a href="https://www.instagram.com/phobia.techno/" target="_blank" class="social-icon" title="Instagram">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-info">
+                        <p class="footer-text">12 de Julio 2024</p>
+                        <p class="footer-text">Fuengirola - Marenostrum</p>
+                        <p class="footer-text">contacto@phobiafest.com</p>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link">Inicio</a>
+                        <a href="Line-Up.html" class="footer-link">Line Up</a>
+                        <a href="Tickets.html" class="footer-link">Tickets</a>
+                        <a href="Nosotros.html" class="footer-link">Nosotros</a>
+                        <a href="Contacto.html" class="footer-link">Contacto</a>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p class="footer-copyright">© 2024 Phobia Festival. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function goToIndex() {
+            window.location.href = 'index.html';
+        }
+        function goToLineUp() {
+            window.location.href = 'Line-Up.html';
+        }
+        function goToTickets() {
+            window.location.href = 'index.html#tickets';
+        }
+        function goToNosotros() {
+            window.location.href = 'Nosotros.html';
+        }
+        function goToContacto() {
+            window.location.href = 'Contacto.html';
+        }
+
+        function toggleLanguage() {
+            // Alternar entre español e inglés
+            const html = document.documentElement;
+            const currentLang = html.getAttribute('lang');
+            const newLang = currentLang === 'es' ? 'en' : 'es';
+            html.setAttribute('lang', newLang);
+            
+            // Textos en español
+            const spanishTexts = {
+                title: 'Phobia | Contacto',
+                mainTitle: 'Ponte en Contacto',
+                subtitle: '¿Preguntas? ¿Necesitas ayuda? Estamos aquí para asegurarnos de que tengas la mejor experiencia.',
+                formTitle: 'Escríbenos',
+                helperText: 'Responderemos lo antes posible. Todos los campos son obligatorios.',
+                nameLabel: 'Nombre',
+                namePlaceholder: 'Tu nombre',
+                emailLabel: 'Email',
+                emailPlaceholder: 'tu@email.com',
+                motivoLabel: 'Motivo',
+                motivoPlaceholder: 'Selecciona una opción',
+                messageLabel: 'Mensaje',
+                messagePlaceholder: 'Cuéntanos más...',
+                privacyText: 'No compartiremos tu información con terceros.',
+                sendButton: 'Enviar'
+            };
+            
+            // Textos en inglés
+            const englishTexts = {
+                title: 'Phobia | Contact',
+                mainTitle: 'Get in Touch',
+                subtitle: 'Questions? Need help? We are here to make sure you have the best experience.',
+                formTitle: 'Write to us',
+                helperText: 'We will respond as soon as possible. All fields are required.',
+                nameLabel: 'Name',
+                namePlaceholder: 'Your name',
+                emailLabel: 'Email',
+                emailPlaceholder: 'your@email.com',
+                motivoLabel: 'Reason',
+                motivoPlaceholder: 'Select an option',
+                messageLabel: 'Message',
+                messagePlaceholder: 'Tell us more...',
+                privacyText: 'We will not share your information with third parties.',
+                sendButton: 'Send'
+            };
+            
+            const texts = newLang === 'es' ? spanishTexts : englishTexts;
+            
+            // Actualizar textos
+            document.title = texts.title;
+            document.querySelector('.section-title').textContent = texts.mainTitle;
+            
+            const subtitle = document.querySelector('.faq-answer');
+            if (subtitle) subtitle.textContent = texts.subtitle;
+            
+            const formTitle = document.querySelector('.contact-card .section-title');
+            if (formTitle) formTitle.textContent = texts.formTitle;
+            
+            const helperText = document.querySelector('.helper-text');
+            if (helperText) helperText.textContent = texts.helperText;
+            
+            // Actualizar etiquetas del formulario
+            const nameLabel = document.querySelector('label[for="name"]');
+            if (nameLabel) nameLabel.textContent = texts.nameLabel;
+            
+            const nameInput = document.querySelector('#name');
+            if (nameInput) nameInput.placeholder = texts.namePlaceholder;
+            
+            const emailLabel = document.querySelector('label[for="email"]');
+            if (emailLabel) emailLabel.textContent = texts.emailLabel;
+            
+            const emailInput = document.querySelector('#email');
+            if (emailInput) emailInput.placeholder = texts.emailPlaceholder;
+            
+            const motivoLabel = document.querySelector('label[for="motivo"]');
+            if (motivoLabel) motivoLabel.textContent = texts.motivoLabel;
+            
+            const motivoSelect = document.querySelector('#motivo option:first-child');
+            if (motivoSelect) motivoSelect.textContent = texts.motivoPlaceholder;
+            
+            const messageLabel = document.querySelector('label[for="message"]');
+            if (messageLabel) messageLabel.textContent = texts.messageLabel;
+            
+            const messageTextarea = document.querySelector('#message');
+            if (messageTextarea) messageTextarea.placeholder = texts.messagePlaceholder;
+            
+            const privacyText = document.querySelectorAll('.helper-text')[1];
+            if (privacyText) privacyText.textContent = texts.privacyText;
+            
+            const sendButton = document.querySelector('.ticket-button');
+            if (sendButton) sendButton.textContent = texts.sendButton;
+        }
+    </script>
+</body>
+</html>
+
+
